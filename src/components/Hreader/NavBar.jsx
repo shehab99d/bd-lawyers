@@ -1,6 +1,8 @@
 import React from 'react';
-import assets from '../../assets/logo-footer.png'
-import { Link } from 'react-router';
+import assets from '../../assets/logo-footer.png';
+import { Link, Links } from 'react-router-dom';
+
+
 const NavBar = () => {
     return (
         <div>
@@ -14,10 +16,15 @@ const NavBar = () => {
                             tabIndex={0}
                             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                             <li>
-                                <Link to='/'><li><a>Home</a></li></Link>
-                                <Link><li><a>My-Bookings</a></li></Link>
-                                <Link><li><a>Blogs</a></li></Link>
-                                <Link to='ErrorPage'><li><a>Contact us</a></li></Link>
+                                <ul className="menu menu-horizontal px-1">
+
+                                    <li><Link to="/">Home</Link></li>
+                                    <Link to='/booking'>My-Bookings</Link>
+                                    <li><Link to="/blogs">Blogs</Link></li>
+                                    <li><Link to="/contact">Contact us</Link></li>
+
+                                </ul>
+
                             </li>
                         </ul>
                     </div>
@@ -30,14 +37,14 @@ const NavBar = () => {
                 </div>
                 <div className="navbar-center hidden lg:flex">
                     <ul className="menu menu-horizontal px-1">
-                        <Link><li><a>Home</a></li></Link>
-                        <Link><li><a>My-Bookings</a></li></Link>
-                        <Link><li><a>Blogs</a></li></Link>
+                        <Link to='/'><li><a>Home</a></li></Link>
+                        <Link to='booking'><li><a>My-Bookings</a></li></Link>
+                        <Link to='blogs'><li><a>Blogs</a></li></Link>
                         <Link to='ErrorPage'><li><a>Contact us</a></li></Link>
                     </ul>
                 </div>
                 <div className="navbar-end">
-                    <a className="btn btn-success text-white rounded-full">Contact Now</a>
+                    <Link to='blogs'><a className="btn btn-success text-white rounded-full">Contact Now</a></Link>
                 </div>
             </div>
         </div>

@@ -1,0 +1,163 @@
+[
+    {
+        "id": 1,
+        "name": "Barrister Mahmud Hasan",
+        "specialty": "Criminal Expert",
+        "experience_years": 12,
+        "license_no": "BD 12451254",
+        "photo_url": "https://i.ibb.co.com/1f9yvqNv/george-oginni.jpg",
+        "consultation_fee": 6000,
+        "available_days": [
+            "Sunday",
+            "Wednesday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Advocate Farhan",
+        "specialty": "Family Law Specialist",
+        "experience_years": 9,
+        "license_no": "BD 12451255",
+        "photo_url": "https://i.ibb.co.com/5gNTBDY7/Daniel-Desantis-1.jpg",
+        "consultation_fee": 4500,
+        "available_days": [
+            "Monday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Advocate Rezaul Karim",
+        "specialty": "Corporate Law",
+        "experience_years": 15,
+        "license_no": "BD 12451256",
+        "photo_url": "https://i.ibb.co.com/spWdXCtx/images-q-tbn-ANd9-Gc-Q7ej8-PE5-Njzmlg-JYONmo2q-Ev5-W3nn-PHV6-KRASC3-P-oy-Fq2-DINic-YSHWHsb-ICf-Q-A3.jpg",
+        "consultation_fee": 7000,
+        "available_days": [
+            "Sunday",
+            "Tuesday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Advocate Laila Sultana",
+        "specialty": "Property Law",
+        "experience_years": 8,
+        "license_no": "BD 12451257",
+        "photo_url": "https://i.ibb.co.com/V00tvtpN/lovepik-image-of-young-female-lawyers-png-image-401874980-wh1200.png",
+        "consultation_fee": 4000,
+        "available_days": [
+            "Saturday",
+            "Monday"
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Barrister Shahin Ahmed",
+        "specialty": "Criminal Expert",
+        "experience_years": 11,
+        "license_no": "BD 12451258",
+        "photo_url": "https://i.ibb.co.com/0VjRD6D9/parker-hall.webp",
+        "consultation_fee": 6500,
+        "available_days": [
+            "Tuesday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Advocate Nayeem Islam",
+        "specialty": "Tax Law",
+        "experience_years": 10,
+        "license_no": "BD 12451259",
+        "photo_url": "https://i.ibb.co.com/9HygfMt9/images-q-tbn-ANd9-Gc-SKNFZI1hag-Jab5-DHMWt-Rbrwqp8677s-Lkhof-V39p-Bw-L5-Lyz2-KTc6-Mga-Eumj8-Jh-XCing.jpg",
+        "consultation_fee": 5000,
+        "available_days": [
+            "Wednesday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Advocate Shaila Nur",
+        "specialty": "Cyber Law",
+        "experience_years": 7,
+        "license_no": "BD 12451260",
+        "photo_url": "https://i.ibb.co.com/LXt12jxL/lawyer-office-law-book-dossier-young-female-working-her-typical-file-31285661.jpg",
+        "consultation_fee": 3500,
+        "available_days": [
+            "Saturday",
+            "Tuesday"
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Advocate Tanvir Rahman",
+        "specialty": "Immigration Law",
+        "experience_years": 6,
+        "license_no": "BD 12451261",
+        "photo_url": "https://i.ibb.co.com/GfRZ53Zd/images-q-tbn-ANd9-Gc-QKu-Q-mk-M5x7-CPfj5-z-Iy-Tbj2-QAk-S3a-Mt-4-O3-UOB9r5z5z4-WWtp-T25-Mc8-Ari-Ja-AK.jpg",
+        "consultation_fee": 3000,
+        "available_days": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Advocate Jannatul Ferdous",
+        "specialty": "Divorce and Child Custody",
+        "experience_years": 9,
+        "license_no": "BD 12451262",
+        "photo_url": "https://i.ibb.co.com/qYr3hrYj/depositphotos-9222678-stock-photo-female-lawyer.jpg",
+        "consultation_fee": 4500,
+        "available_days": [
+            "Sunday",
+            "Thursday"
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Barrister Imran Kabir",
+        "specialty": "Constitutional Law",
+        "experience_years": 14,
+        "license_no": "BD 12451263",
+        "photo_url": "https://i.ibb.co.com/d4CvKLyz/images-q-tbn-ANd9-Gc-QSGmqv8-Kx3z-CGzg-SH8i-PYD4i-Frw-BWO3-Wu-P1-Q-s.jpg",
+        "consultation_fee": 6800,
+        "available_days": [
+            "Monday",
+            "Wednesday",
+            "Saturday"
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Advocate Nusrat Jahan",
+        "specialty": "Labor and Employment Law",
+        "experience_years": 5,
+        "license_no": "BD 12451264",
+        "photo_url": "https://i.ibb.co.com/cS1Mg4g3/images-q-tbn-ANd9-Gc-RFXe9-Nw-Uhoe4mim-E9-GOZ9hz-Ms-K9-Lp-Ja01-Sg-s.jpg",
+        "consultation_fee": 3200,
+        "available_days": [
+            "Friday",
+            "Sunday"
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Advocate Salman Saeed",
+        "specialty": "Human Rights Law",
+        "experience_years": 13,
+        "license_no": "BD 12451265",
+        "photo_url": "https://i.ibb.co.com/TMpzVdYC/images-q-tbn-ANd9-Gc-Szqh1pa3-Lz-ZEr-Gm9v-P1-Fsf9-Pea2-Y2-Xh-Ci-L6-Idsip0-LI9fwod-Fzpy-PZ7-XA96l9-QQ.jpg",
+        "consultation_fee": 5800,
+        "available_days": [
+            "Tuesday",
+            "Thursday",
+            "Saturday"
+        ]
+    }
+]
