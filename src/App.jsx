@@ -1,12 +1,14 @@
-import './App.css'
+import { Outlet } from 'react-router-dom';
+import Loader from './Pages/Loader/Loader';
 
 function App() {
-
   return (
-    <>
-      <h1 className=''>Vite + React</h1>
-    </>
-  )
+    <div className='max-w-7xl mx-auto px-4'>
+      <Loader></Loader>
+      {/* Optional: Navbar, Footer */}
+      <Outlet /> {/* Child route ekhane render hobe */}
+    </div>
+  );
 }
 
-export default App
+export default App;

@@ -1,4 +1,4 @@
-import React, { Component } from 'react';
+import React from 'react';
 import {
     createBrowserRouter,
 } from "react-router-dom";
@@ -9,32 +9,36 @@ import LawyerDetails from '../Pages/Details/LawyerDetails';
 import Bookings from '../Pages/Bookings/Bookings';
 import Blog from '../Pages/Blogs/Blog';
 
+const fetchData = async () => {
+    const res = await fetch('/Blog.json');
+    return res.json(); // return fetched data
+}
 
 export const router = createBrowserRouter([
     {
         path: "/",
-        Component: Root,
-        errorElement: <ErrorPage></ErrorPage>,
-        children:[
+        element: <Root />,   
+        errorElement: <ErrorPage />, 
+        children: [
             {
                 index: true,
-                loader:() => fetch('/Blog.json'),
+                loader: fetchData,
                 path: '/',
-                Component: Home,
+                element: <Home />, 
             },
             {
                 path: '/details/:id',
-                loader:() => fetch('/Blog.json'),
-                Component: LawyerDetails
+                loader: fetchData,
+                element: <LawyerDetails />
             },
             {
-                path:'/booking',
-                loader:() => fetch('/Blog.json'),
-                Component: Bookings,
+                path: '/booking',
+                loader: fetchData,
+                element: <Bookings />,  
             },
             {
                 path: 'blogs',
-                Component: Blog,
+                element: <Blog />, 
             }
         ]
     },

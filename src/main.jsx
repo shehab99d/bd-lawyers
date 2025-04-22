@@ -5,9 +5,7 @@ import App from './App.jsx'
 import {
   RouterProvider,
 } from "react-router";
-import { router } from './Routes/routes.jsx';
-
-
+import { router } from './Routes/routes'; // named import for router
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
