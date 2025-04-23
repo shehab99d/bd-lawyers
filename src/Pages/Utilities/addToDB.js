@@ -13,7 +13,8 @@ const addToStoredDB = (id) => {
         storedLawyersData.push(id);
         localStorage.setItem("Lawyers", JSON.stringify(storedLawyersData));
     } else {
-        alert("This Data Is Already Existed");
+        // alert("This Data Is Already Existed");
+        alert("this item is already existe")
     }
 };
 

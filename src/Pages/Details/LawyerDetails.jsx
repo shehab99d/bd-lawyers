@@ -1,10 +1,10 @@
 import React from 'react';
 import { useNavigate, useParams, useLoaderData } from 'react-router';
-import { ToastContainer, toast } from 'react-toastify'; // Import Toastify components
 import assets from '../../assets/Frame.png';
 import LawyerNotFound from '../LawyerNotFound/LawyerNotFound';
 import { addToStoredDB } from '../Utilities/addToDB';
-import 'react-toastify/dist/ReactToastify.css'; // Import styles for Toastify
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 const LawyerDetails = () => {
     const navigate = useNavigate();
@@ -22,21 +22,14 @@ const LawyerDetails = () => {
     const isAvailableToday = available_days.includes(today);
 
     const handleAppointment = (id) => {
-        addToStoredDB(id);  
-        toast.success('Your appointment has been successfully booked!', {
-            position: "top-right",
-            autoClose: 5000,
-            hideProgressBar: true,
-            closeOnClick: true,
-            pauseOnHover: true,
-            draggable: true,
-            progress: undefined,
-        });
+        addToStoredDB(id);
     };
 
     const handleBookNow = (id) => {
-        handleAppointment(id); 
-        navigate('/booking');
+        handleAppointment(id);
+        navigate('/booking', {
+            state: { toastMsg: "Appointment Booked Successfully!" }
+        });
     };
 
     return (
@@ -86,18 +79,17 @@ const LawyerDetails = () => {
                         </div>
                         <hr className="border-t border-dashed border-gray-500 my-4 mx-7 " />
                     </div>
-                    <h1 className='px-5 flex items-center mx-36 py-1 rounded-md text-center text-[#FFA000] bg-[rgba(255,160,0,0.1)]'>
-                        <span><img className='mr-2' src={assets} alt="" /></span> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.
+                    <ToastContainer />
+                    <h1 className='px-5 flex items-center lg:mx-36 py-1 rounded-md text-center text-[#FFA000] bg-[rgba(255,160,0,0.1)]'>
+                        <span><img className='mr-2' src={assets} alt="" /></span> Due to high patient volume, we are currently accepting appointments for today only.
                     </h1>
                     <div className='text-center mb-10'>
-                        {/* Remove Link and directly handle button click */}
-                        <button onClick={() => handleBookNow(id)} className='btn btn-block rounded-full mt-20 btn-accent'>Book Appointment Now</button>
+                        <button onClick={() => handleBookNow(id)} className='btn btn-block rounded-full mt-20 btn-accent'>
+                            Book Appointment Now
+                        </button>
                     </div>
                 </div>
             </div>
-
-            {/* ToastContainer for displaying toast messages */}
-            <ToastContainer />
         </div>
     );
 };
