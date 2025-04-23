@@ -11,7 +11,11 @@ import Blog from '../Pages/Blogs/Blog';
 
 const fetchData = async () => {
     const res = await fetch('/Blog.json');
-    return res.json(); // return fetched data
+    return res.json();
+}
+const data = async () =>{
+    const res = await fetch('/Blogs.json');
+    return res.json();
 }
 
 export const router = createBrowserRouter([
@@ -38,6 +42,7 @@ export const router = createBrowserRouter([
             },
             {
                 path: 'blogs',
+                loader: data,
                 element: <Blog />, 
             }
         ]

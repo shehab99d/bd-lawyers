@@ -12,10 +12,10 @@ const Footer = () => {
                 </div>
                 <nav >
                     <ul className="grid grid-flow-col gap-4">
-                        <Link><li>Home</li></Link>
-                        <Link><li>My-Bookings</li></Link>
-                        <Link><li>Blogs</li></Link>
-                        <Link><li>Contact Us</li></Link>
+                        <Link to='/'><li>Home</li></Link>
+                        <Link to='booking'><li>My-Bookings</li></Link>
+                        <Link to='blogs'><li>Blogs</li></Link>
+                        <Link to='ErrorPage'><li>Contact Us</li></Link>
                     </ul>
                 </nav>
                 <nav>

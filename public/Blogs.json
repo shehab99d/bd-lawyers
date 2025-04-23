@@ -1,0 +1,27 @@
+[
+        {
+            "id": 1,
+            "question": "What is useState and how does it work in React?",
+            "info": "useState is a Hook that allows you to add state to your functional components in React. It returns an array with two values: the current state value and a function that allows you to update it. The state can be a primitive value, object, or array, and the component will re-render whenever the state is updated."
+        },
+        {
+            "id": 2,
+            "question": "What is the purpose of useEffect in React?",
+            "info": "useEffect is a Hook that allows you to perform side effects in functional components. It is used for operations like data fetching, DOM manipulations, and subscriptions. It runs after the render cycle and can be configured to run only when certain dependencies change, improving performance."
+        },
+        {
+            "id": 3,
+            "question": "What is a custom hook in React and when should you use one?",
+            "info": "A custom hook is a JavaScript function that starts with 'use' and allows you to reuse logic across multiple components. It is used when you want to extract and share stateful logic between components. Custom hooks help to keep your code DRY (Don't Repeat Yourself) and maintainable."
+        },
+        {
+            "id": 4,
+            "question": "Difference between controlled and uncontrolled components. Which one is better?",
+            "info": "In controlled components, the form data is handled by the React component state, whereas in uncontrolled components, the DOM itself manages the form data. Controlled components provide more control over the form data and are preferred when you need to interact with or manipulate the form data directly. Uncontrolled components are simpler but provide less control."
+        },
+        {
+            "id": 5,
+            "question": "Tell us something about useFormStatus() in React.",
+            "info": "useFormStatus() is a React Hook used in form handling to track the submission state of a form, such as whether it’s being submitted or whether the form submission was successful. It simplifies managing form statuses, such as loading or error states, and is particularly useful for building accessible forms."
+        }
+    ]

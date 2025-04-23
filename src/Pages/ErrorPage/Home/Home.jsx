@@ -1,18 +1,24 @@
 import React from 'react';
+import { Helmet } from 'react-helmet';
 import Banner from '../../Banner/Banner';
 import BestLawyers from '../../BestLawyers/BestLawyers';
-import { useLoaderData } from 'react-router';
 import Services from '../../Services/Services';
-import Bookings from '../../Bookings/Bookings';
+import { useLoaderData } from 'react-router';
 
 const Home = () => {
     const data = useLoaderData();
-    
+
     return (
         <div>
-            <Banner></Banner>
-            <BestLawyers data={data}></BestLawyers>
-            <Services></Services>
+            <Helmet>
+                <title>BD Lawyers</title>
+                <link rel="icon" type="image/jpeg" href="/favicon.ico" />
+            </Helmet>
+
+
+            <Banner />
+            <BestLawyers data={data} />
+            <Services />
         </div>
     );
 };
