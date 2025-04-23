@@ -19,7 +19,7 @@ const SingleLawyer = ({ lawyer }) => {
             </figure>
             <div className="card-body">
                 <div className="flex">
-                    <h1 className="text-green-500 px-4 py-1 rounded-full bg-[rgba(9,152,47,0.1)]">Available</h1>
+                    <h1 className="text-green-500 px-4 py-3  lg:py-1 rounded-full bg-[rgba(9,152,47,0.1)]">Available</h1>
                     <h1 className="text-[#176AE5] px-4 py-1 bg-[rgba(23,106,229,0.1)] rounded-full ml-3">{lawyer.experience_years}+ Years Experience</h1>
                 </div>
                 <h2 className="card-title">{lawyer.name}</h2>
